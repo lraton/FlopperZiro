@@ -28,7 +28,7 @@ A Flipper Zero clone, but cheapest, DIY and siply Open Source, made with Arduino
 ![side pic](/img/img-profile.jpg)
 
 ## Star History
-[![Star History Chart](https://api.star-history.com/svg?repos=lraton/FlopperZiro&type=Date)](https://star-history.com/#lraton/FlopperZiro&Date)
+[![Star History Chart](https://star-history.dera.page/svg?repos=lraton/FlopperZiro&type=Date)](https://star-history.dera.page/#lraton/FlopperZiro&Date)
 
 ## Hardware Components
 - **Microcontroller:** STM32-L432KC
